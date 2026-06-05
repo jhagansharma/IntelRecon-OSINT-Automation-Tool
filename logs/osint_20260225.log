@@ -1,0 +1,3 @@
+2026-02-25 09:22:33 [INFO    ] osint_framework: API request: GET https://rdap.org/domain/novaemail.me
+2026-02-25 09:22:33 [ERROR   ] osint_framework: API connection error: GET https://rdap.org/domain/novaemail.me → [WinError 10054] An existing connection was forcibly closed by the remote host
+2026-02-25 09:22:33 [INFO    ] osint_framework: API request: GET https://rdap.verisign.com/com/v1/domain/novaemail.me
